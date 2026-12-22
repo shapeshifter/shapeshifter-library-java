@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `UftpPayloadHandler#notifyNewIncomingMessage(UftpParticipant, PayloadMessageType)` and `UftpPayloadHandler#notifyNewOutgoingMessage(UftpParticipant, PayloadMessageType)`. The methods that take an `IncomingUftpMessage` or `OutgoingUftpMessage` are now abstract.
 - `UftpIncomingHandler#handle(UftpParticipant, T)` and `UftpOutgoingHandler#handle(UftpParticipant, T)`. `handle(IncomingUftpMessage<T>)` and `handle(OutgoingUftpMessage<T>)` are now abstract.
 - `UftpReceivedMessageService#process(UftpParticipant, PayloadMessageType)`. Use `process(IncomingUftpMessage)`.
+- `IspPowerDiscrepancyValidator`. A `FlexRequest` with a `Requested` ISP that has `MinPower < 0` and `MaxPower > 0` is no longer rejected.
 
 ### Fixed
 - README: wrong class name `UftpVerifyTool`, the class is `UftpVerifySignedMessageTool`.

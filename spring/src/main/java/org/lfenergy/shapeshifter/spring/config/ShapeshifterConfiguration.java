@@ -163,7 +163,6 @@ public class ShapeshifterConfiguration {
                 new FlexOrderFlexibilityMatchValidator(uftpMessageSupport),
                 new FlexOrderIspMatchValidator(uftpMessageSupport),
                 new FlexOrderPriceMatchValidator(uftpMessageSupport),
-                new IspPowerDiscrepancyValidator(),
                 new IspRequestedDispositionValidator(),
                 new MinActivationFactorValidator(),
                 new UnsolicitedFlexOfferValidator(),

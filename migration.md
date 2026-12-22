@@ -19,6 +19,9 @@ All methods that were deprecated in 2.3.0 and 3.7.0 are removed. The replacement
 ### `UftpReceivedMessageService`
 `process(UftpParticipant, PayloadMessageType)` is removed. Use `process(IncomingUftpMessage)`. If you only have a sender and a payload, create the message with `IncomingUftpMessage.create(from, payloadMessage, null, null)`.
 
+### `IspPowerDiscrepancyValidator`
+The validator is removed and no longer registered. A `FlexRequest` with a `Requested` ISP that has `MinPower < 0` and `MaxPower > 0` now passes validation. If you need the old behaviour, copy the validator into your project and add it as a `UftpUserDefinedValidator<FlexRequest>`.
+
 # Version 3.7
 `UftpValidator#isValid` and `UftpValidator#getReason` are deprecated. Replace them with one `validate` method that returns both the validity and the rejection reason:
 
